@@ -1,0 +1,24 @@
+{
+  "scope": "GL(2,5) x C2, finite local difference and section identities only",
+  "code_size": 960,
+  "layer_orders": [
+    2,
+    60,
+    2,
+    2,
+    2
+  ],
+  "simple_layer_class_sizes": [
+    1,
+    12,
+    12,
+    15,
+    20
+  ],
+  "involutions_lifting_to_order_four": 15,
+  "matrix_pairs": 230400,
+  "ordered_code_pairs": 921600,
+  "changed_link_signs": 460800,
+  "control_wrong_factor_order_matrix_pairs": 214288,
+  "control_raw_difference_label_mismatches": 225808
+}
