@@ -1,0 +1,262 @@
+{
+  "mixed_8_4_6": {
+    "moduli": [
+      8,
+      4,
+      6
+    ],
+    "phase_period": 48,
+    "support": 16,
+    "fourier_support": 192,
+    "labels_without_kernel_aliasing": 192,
+    "columns": [
+      "cut_mask",
+      "supported_Paulis",
+      "unphased_rank",
+      "cross_factor",
+      "rank"
+    ],
+    "cuts": [
+      [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      [
+        2,
+        1,
+        2,
+        2,
+        4
+      ],
+      [
+        3,
+        16,
+        2,
+        1,
+        2
+      ],
+      [
+        4,
+        3,
+        2,
+        1,
+        2
+      ],
+      [
+        5,
+        12,
+        2,
+        2,
+        4
+      ],
+      [
+        6,
+        6,
+        2,
+        2,
+        4
+      ],
+      [
+        7,
+        192,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "quaternion_N24": [
+    [
+      1,
+      -2,
+      -3,
+      -3
+    ],
+    [
+      2,
+      1,
+      -3,
+      3
+    ],
+    [
+      3,
+      3,
+      1,
+      -2
+    ],
+    [
+      3,
+      -3,
+      2,
+      1
+    ]
+  ],
+  "correction_mod4_sign_exponents": {
+    "0": 128,
+    "4": 128
+  },
+  "mixed_6_2_3": {
+    "moduli": [
+      6,
+      2,
+      3
+    ],
+    "phase_period": 12,
+    "support": 36,
+    "fourier_support": 36,
+    "labels_without_kernel_aliasing": 36,
+    "columns": [
+      "cut_mask",
+      "supported_Paulis",
+      "unphased_rank",
+      "cross_factor",
+      "rank"
+    ],
+    "cuts": [
+      [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        6,
+        6
+      ],
+      [
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        3,
+        4,
+        1,
+        3,
+        3
+      ],
+      [
+        4,
+        1,
+        1,
+        3,
+        3
+      ],
+      [
+        5,
+        9,
+        1,
+        2,
+        2
+      ],
+      [
+        6,
+        1,
+        1,
+        6,
+        6
+      ],
+      [
+        7,
+        36,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "small_congruences": {
+    "2": {
+      "one_square": 1,
+      "two_squares": [
+        0,
+        1
+      ],
+      "kappa_conjugation": 1,
+      "eps_I2_and_hyperbolic": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "gauss_mod4_I2_and_negative_I2": "not applicable"
+    },
+    "3": {
+      "one_square": null,
+      "two_squares": [
+        1,
+        1
+      ],
+      "kappa_conjugation": 2
+    },
+    "4": {
+      "one_square": null,
+      "two_squares": null,
+      "kappa_conjugation": 4,
+      "eps_I2_and_hyperbolic": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "gauss_mod4_I2_and_negative_I2": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          -2
+        ]
+      ]
+    },
+    "5": {
+      "one_square": 2,
+      "two_squares": [
+        0,
+        2
+      ],
+      "kappa_conjugation": 1
+    },
+    "6": {
+      "one_square": null,
+      "two_squares": [
+        1,
+        2
+      ],
+      "kappa_conjugation": 2,
+      "eps_I2_and_hyperbolic": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "gauss_mod4_I2_and_negative_I2": "not applicable"
+    }
+  },
+  "arithmetic": "exact integer and cyclotomic"
+}

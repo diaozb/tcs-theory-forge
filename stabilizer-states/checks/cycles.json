@@ -1,0 +1,403 @@
+{
+  "scope": "Exact small PLC and reduced-density checks. No test of arbitrary unitaries or novelty.",
+  "matrix_M_rows": [
+    3,
+    7,
+    5
+  ],
+  "map": {
+    "register_order": "least significant bit first",
+    "source_to_target": [
+      0,
+      5,
+      7,
+      2,
+      3,
+      6,
+      4,
+      1
+    ],
+    "pairings_checked": 64,
+    "all_signed_amplitudes": 32768
+  },
+  "direct_partial_traces": [
+    {
+      "local_dimension": 2,
+      "gram_entries": 64,
+      "trace_denominator": 32
+    },
+    {
+      "local_dimension": 4,
+      "gram_entries": 4096,
+      "trace_denominator": 1024
+    },
+    {
+      "local_dimension": 4,
+      "gram_entries": 4096,
+      "trace_denominator": 1024
+    },
+    {
+      "local_dimension": 8,
+      "gram_entries": 262144,
+      "trace_denominator": 32768
+    },
+    {
+      "local_dimension": 8,
+      "gram_entries": 262144,
+      "trace_denominator": 32768
+    }
+  ],
+  "projection_search": [
+    {
+      "n": 5,
+      "form": [
+        1
+      ],
+      "ambient_bits": 20,
+      "endomorphism_dimension": 1,
+      "self_adjoint_dimension": 1,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 1
+      }
+    },
+    {
+      "n": 5,
+      "form": [
+        2,
+        1
+      ],
+      "ambient_bits": 80,
+      "endomorphism_dimension": 4,
+      "self_adjoint_dimension": 3,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "2": 1
+      }
+    },
+    {
+      "n": 5,
+      "form": [
+        1,
+        2
+      ],
+      "ambient_bits": 80,
+      "endomorphism_dimension": 4,
+      "self_adjoint_dimension": 3,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "n": 5,
+      "form": [
+        1,
+        4,
+        2
+      ],
+      "ambient_bits": 180,
+      "endomorphism_dimension": 9,
+      "self_adjoint_dimension": 6,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 4,
+        "2": 4,
+        "3": 1
+      }
+    },
+    {
+      "n": 5,
+      "form": [
+        1,
+        2,
+        4
+      ],
+      "ambient_bits": 180,
+      "endomorphism_dimension": 9,
+      "self_adjoint_dimension": 6,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 4,
+        "2": 4,
+        "3": 1
+      }
+    },
+    {
+      "n": 5,
+      "form": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "ambient_bits": 320,
+      "endomorphism_dimension": 16,
+      "self_adjoint_dimension": 10,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "2": 20,
+        "4": 1
+      }
+    },
+    {
+      "n": 5,
+      "form": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "ambient_bits": 320,
+      "endomorphism_dimension": 16,
+      "self_adjoint_dimension": 10,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 8,
+        "2": 20,
+        "3": 8,
+        "4": 1
+      }
+    },
+    {
+      "n": 7,
+      "form": [
+        1
+      ],
+      "ambient_bits": 28,
+      "endomorphism_dimension": 1,
+      "self_adjoint_dimension": 1,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 1
+      }
+    },
+    {
+      "n": 7,
+      "form": [
+        2,
+        1
+      ],
+      "ambient_bits": 112,
+      "endomorphism_dimension": 4,
+      "self_adjoint_dimension": 3,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "2": 1
+      }
+    },
+    {
+      "n": 7,
+      "form": [
+        1,
+        2
+      ],
+      "ambient_bits": 112,
+      "endomorphism_dimension": 4,
+      "self_adjoint_dimension": 3,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "n": 7,
+      "form": [
+        1,
+        4,
+        2
+      ],
+      "ambient_bits": 252,
+      "endomorphism_dimension": 9,
+      "self_adjoint_dimension": 6,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 4,
+        "2": 4,
+        "3": 1
+      }
+    },
+    {
+      "n": 7,
+      "form": [
+        1,
+        2,
+        4
+      ],
+      "ambient_bits": 252,
+      "endomorphism_dimension": 9,
+      "self_adjoint_dimension": 6,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 4,
+        "2": 4,
+        "3": 1
+      }
+    },
+    {
+      "n": 7,
+      "form": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "ambient_bits": 448,
+      "endomorphism_dimension": 16,
+      "self_adjoint_dimension": 10,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "2": 20,
+        "4": 1
+      }
+    },
+    {
+      "n": 7,
+      "form": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "ambient_bits": 448,
+      "endomorphism_dimension": 16,
+      "self_adjoint_dimension": 10,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 8,
+        "2": 20,
+        "3": 8,
+        "4": 1
+      }
+    },
+    {
+      "n": 9,
+      "form": [
+        1
+      ],
+      "ambient_bits": 36,
+      "endomorphism_dimension": 1,
+      "self_adjoint_dimension": 1,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 1
+      }
+    },
+    {
+      "n": 9,
+      "form": [
+        2,
+        1
+      ],
+      "ambient_bits": 144,
+      "endomorphism_dimension": 4,
+      "self_adjoint_dimension": 3,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "2": 1
+      }
+    },
+    {
+      "n": 9,
+      "form": [
+        1,
+        2
+      ],
+      "ambient_bits": 144,
+      "endomorphism_dimension": 4,
+      "self_adjoint_dimension": 3,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "n": 9,
+      "form": [
+        1,
+        4,
+        2
+      ],
+      "ambient_bits": 324,
+      "endomorphism_dimension": 9,
+      "self_adjoint_dimension": 6,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 4,
+        "2": 4,
+        "3": 1
+      }
+    },
+    {
+      "n": 9,
+      "form": [
+        1,
+        2,
+        4
+      ],
+      "ambient_bits": 324,
+      "endomorphism_dimension": 9,
+      "self_adjoint_dimension": 6,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 4,
+        "2": 4,
+        "3": 1
+      }
+    },
+    {
+      "n": 9,
+      "form": [
+        2,
+        1,
+        8,
+        4
+      ],
+      "ambient_bits": 576,
+      "endomorphism_dimension": 16,
+      "self_adjoint_dimension": 10,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "2": 20,
+        "4": 1
+      }
+    },
+    {
+      "n": 9,
+      "form": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "ambient_bits": 576,
+      "endomorphism_dimension": 16,
+      "self_adjoint_dimension": 10,
+      "idempotents_by_local_qubit_rank": {
+        "0": 1,
+        "1": 8,
+        "2": 20,
+        "3": 8,
+        "4": 1
+      }
+    }
+  ],
+  "even_cycle_control": {
+    "n": 6,
+    "form": [
+      2,
+      1
+    ],
+    "ambient_bits": 96,
+    "endomorphism_dimension": 8,
+    "self_adjoint_dimension": 4,
+    "idempotents_by_local_qubit_rank": {
+      "0": 1,
+      "1": 6,
+      "2": 1
+    }
+  }
+}

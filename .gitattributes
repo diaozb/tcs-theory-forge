@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.pdf binary
+*.zip binary
+*/proof.md -text
+*/checks/*.csv -text
+*/checks/*/*.lean -text

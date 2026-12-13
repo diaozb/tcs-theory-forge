@@ -1,0 +1,154 @@
+{
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "leanchecker_replay": [
+    "replaying Audit",
+    "replaying Catalyst",
+    "replaying Dual",
+    "replaying Extension",
+    "replaying Fourier",
+    "replaying Local",
+    "replaying Quadratic",
+    "replaying Quaternion",
+    "replaying Residues",
+    "replaying Spectral",
+    "replaying Squares",
+    "replaying Stabilizer",
+    "replaying Twist"
+  ],
+  "scope": "Pauli fixed-line data, phase packets, label-code and inverse-phase amplitude identities, and an abstract additive log evaluation. No Hilbert-space library, asymptotic spectrum implementation, Gaussian cut formula, literature or novelty check.",
+  "source_sha256": {
+    "Audit.lean": "a4f4ea464c654cb48f5228c3ff294239740d9a3e0d92575bb56967b64051a2d0",
+    "Catalyst.lean": "3c9bc151d447137d4cf91cab01f629fa44268c2293a28c8b69cb7e40cdf50c95",
+    "Dual.lean": "a380ddd99e3cd117f4aec8d914805ef38859654aa1a0d9f261afa48db41271fb",
+    "Extension.lean": "a69b896d0779303ebe8b25386bd9f7178ad39c8e2ba14833d2d17d0e56fef21e",
+    "Fourier.lean": "d4e08f2ede71b8a09715ac53dd44a09ddadb25343ec69c9e9a10cf2b11a719d6",
+    "Local.lean": "859c3c60d35d41c50d7e84940a93f15e14cbc7d4c1fc8f6e6215bff3d8f4cd5c",
+    "Quadratic.lean": "51b404de6e4b44eba9bb7d176e956956f8d326e805bc78a2cfdb70488bcaad3d",
+    "Quaternion.lean": "c40f9dc5c82a3096d64c89940a76aa4b06c259cdb5583bcd11ddc4b7e7f47a96",
+    "Residues.lean": "479c989c63834fdeba7fc294139325700f351393803315df65470417f433a340",
+    "Spectral.lean": "31b67bf7e5ba5a29618020d6cbf75201cdeb01523026d7bc3a2f3f0b08faa60c",
+    "Squares.lean": "1fda79c53b61a7a34ecc89d02ac444c01370b18bd0f267ad8d39e38d66c570ae",
+    "Stabilizer.lean": "12fc746f91d7db64435d9cad8071e5c74813c3415109c2e84109716b77878a34",
+    "Twist.lean": "493f23ebc84e25ede93efb7348baf68a645275231245208654f3b9399278d911"
+  },
+  "theorem_axioms": {
+    "Descent.repNonnegative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "batches": [
+      "Quot.sound",
+      "propext"
+    ],
+    "characterDefect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "codeCoefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "congruence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "exactCatalyst": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "exactTwist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extendCharacter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fourSquares": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fullCode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "lagrangian": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "localMatrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "localMix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "localTwist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "matrixInverses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "nine": [
+      "Quot.sound",
+      "propext"
+    ],
+    "normalForm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "orthogonality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "pauliCatalyst": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "pauliConjugation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "shortMove": [
+      "Quot.sound",
+      "propext"
+    ],
+    "spectralSquare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "threePhases": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "twoInverses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "verified": true
+}

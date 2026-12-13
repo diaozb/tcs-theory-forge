@@ -1,0 +1,39 @@
+{
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "leanchecker_replay": [
+    "replaying Bridge",
+    "replaying FiveCycle"
+  ],
+  "scope": "Sign functions, signed binary Pauli labels and five local commutation forms. No assertion on Hilbert space semantics, general local unitaries or novelty.",
+  "source_sha256": {
+    "Bridge.lean": "a218a1d17434eaed6be7813dcfb1cc32d3a6b35f9e86e28026f15488b4aa80bb",
+    "FiveCycle.lean": "581910ec1b8f0055aabd5cc5afb660742eadee293079627572f201ca891d3bea"
+  },
+  "theorem_axioms": {
+    "allPaulis": [
+      "Quot.sound",
+      "propext"
+    ],
+    "bothNonsplit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "commutatorSign": [],
+    "localTuple": [],
+    "noCancellation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "nonunique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "productSigns": [
+      "propext"
+    ]
+  },
+  "verified": true
+}

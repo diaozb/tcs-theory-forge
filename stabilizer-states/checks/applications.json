@@ -1,0 +1,101 @@
+{
+  "path": [
+    {
+      "N": 2,
+      "m": 1,
+      "outputs": 32,
+      "cuts_checked": 32
+    },
+    {
+      "N": 3,
+      "m": 1,
+      "outputs": 243,
+      "cuts_checked": 32
+    },
+    {
+      "N": 4,
+      "m": 1,
+      "outputs": 1024,
+      "cuts_checked": 32
+    },
+    {
+      "N": 2,
+      "m": 2,
+      "outputs": 1024,
+      "cuts_checked": 32
+    },
+    {
+      "N": 2,
+      "m": 3,
+      "outputs": 32768,
+      "cuts_checked": 32
+    },
+    {
+      "N": 3,
+      "m": 2,
+      "outputs": 59049,
+      "cuts_checked": 32
+    }
+  ],
+  "mixed_triangle": [
+    [
+      9,
+      8
+    ],
+    [
+      16,
+      2
+    ],
+    [
+      25,
+      2
+    ]
+  ],
+  "grouped_pentagon": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "sign_tensor": {
+    "positive": 3712,
+    "negative": 384,
+    "first_rank_mod_1009": 16
+  }
+}

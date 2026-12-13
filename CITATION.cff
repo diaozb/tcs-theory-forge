@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+type: dataset
+title: "TCS Theory Forge: AI Research Notes in Theoretical Computer Science"
+message: "Cite ZiBo Diao for organizing and curating this AI exploration. For a specific result, use the record listed in CITATIONS.bib and name the relevant section."
+authors:
+  - family-names: Diao
+    given-names: ZiBo
+    affiliation: Tsinghua University
+    website: "https://github.com/diaozb"
+url: "https://github.com/diaozb/tcs-theory-forge"
+abstract: "A curated collection of AI-generated mathematical drafts and reproducible finite checks. The general arguments and novelty await independent human review."
+keywords:
+  - theoretical computer science
+  - AI-assisted research
+  - asymptotic spectrum of tensors
+  - stabilizer states
