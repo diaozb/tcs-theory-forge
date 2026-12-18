@@ -1,6 +1,6 @@
 # Gaussian Cuts for Finite Group Codes and a Sixteen-Party Separation
 
-**[ZiBo Diao](https://github.com/diaozb) · Tsinghua University**
+**[Zibo Diao](https://github.com/diaozb) · Tsinghua University**
 
 [Paper](paper.pdf) · [LaTeX](source.zip) · [Supplementary proofs in Chinese](supplement.pdf) · [中文原稿](proof.md) · [BibTeX](../CITATIONS.bib)
 

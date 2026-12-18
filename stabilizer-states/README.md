@@ -1,6 +1,6 @@
 # The Tensor Spectrum of Stabilizer States and the Failure of Cancellation
 
-**[ZiBo Diao](https://github.com/diaozb) · Tsinghua University**
+**[Zibo Diao](https://github.com/diaozb) · Tsinghua University**
 
 [Paper](paper.pdf) · [LaTeX](source.zip) · [中文完整推导](proof.md) · [BibTeX](../CITATIONS.bib)
 

@@ -1,6 +1,6 @@
 # TCS Theory Forge
 
-**[ZiBo Diao](https://github.com/diaozb) · Tsinghua University**
+**[Zibo Diao](https://github.com/diaozb) · Tsinghua University**
 
 I study how far AI systems can go in developing mathematical arguments. This collection presents the resulting papers and the evidence behind them. Each entry links to the manuscript, its LaTeX source, and the original derivation.
 
@@ -19,6 +19,6 @@ Please cite the individual paper using [BibTeX](CITATIONS.bib). For a particular
 
 ## Scope and verification
 
-ZiBo Diao organized the research. OpenAI Codex produced mathematical arguments, programs and manuscripts. Gemini and Claude critiqued the underlying drafts. The papers are preprints. Their general proofs, references and originality await independent human review.
+Zibo Diao organized the research. OpenAI Codex produced mathematical arguments, programs and manuscripts. Gemini and Claude critiqued the underlying drafts. The papers are preprints. Their general proofs, references and originality await independent human review.
 
 Run `python -I verify.py` with Python 3.11 or later to reproduce the finite examples in the first two papers. Run [the four-party checks](four-party-stabilizers/verify.py) with `python -I four-party-stabilizers/verify.py`. The programs use the standard library. For corrections, please identify the paper, the claim and the affected equation or section.

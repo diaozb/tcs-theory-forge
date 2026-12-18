@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 type: dataset
 title: "TCS Theory Forge: AI Research Notes in Theoretical Computer Science"
-message: "Cite ZiBo Diao for organizing and curating this AI exploration. For a specific result, use the record listed in CITATIONS.bib and name the relevant section."
+message: "Cite Zibo Diao for organizing and curating this AI exploration. For a specific result, use the record listed in CITATIONS.bib and name the relevant section."
 authors:
   - family-names: Diao
-    given-names: ZiBo
+    given-names: Zibo
     affiliation: Tsinghua University
     website: "https://github.com/diaozb"
 url: "https://github.com/diaozb/tcs-theory-forge"

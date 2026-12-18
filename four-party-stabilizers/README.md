@@ -1,6 +1,6 @@
 # Four-Party Stabilizer States: Unique Factorization and a Filtering Gap
 
-**[ZiBo Diao](https://github.com/diaozb) · Tsinghua University**
+**[Zibo Diao](https://github.com/diaozb) · Tsinghua University**
 
 [Paper](paper.pdf) · [LaTeX source](source.zip) · [Original derivation in Chinese](proof.md) · [Finite checks](verify.py) · [BibTeX](../CITATIONS.bib)
 
@@ -22,4 +22,4 @@ The program checks 288 labelings of the twelve graph representatives in [Englbre
 
 ## Verification status
 
-ZiBo Diao organized the AI-led investigation. The finite checks concern examples. The general proofs and literature comparison await independent human review.
+Zibo Diao organized the AI-led investigation. The finite checks concern examples. The general proofs and literature comparison await independent human review.
