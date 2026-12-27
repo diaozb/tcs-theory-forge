@@ -12,6 +12,7 @@ I study how far AI systems can go in developing mathematical arguments. This col
 | Gaussian Cuts for Finite Group Codes and a Sixteen-Party Separation | [PDF](gaussian-cuts/paper.pdf) | [LaTeX](gaussian-cuts/source.zip) · [Supplement](gaussian-cuts/) |
 | Four-Party Stabilizer States: Unique Factorization and a Filtering Gap | [PDF](four-party-stabilizers/paper.pdf) | [LaTeX](four-party-stabilizers/source.zip) · [Supplement](four-party-stabilizers/) |
 | The Exact Detour Formula for Hidden Permutations with Two Controls | [PDF](the-exact-detour-formula-for-hidden-permutations-with-802f9531/paper.pdf) | [LaTeX](the-exact-detour-formula-for-hidden-permutations-with-802f9531/source.zip) · [Supplement](the-exact-detour-formula-for-hidden-permutations-with-802f9531/) |
+| A Single-Copy Gap for Tensor Support Functionals on the Boundary | [PDF](a-single-copy-gap-for-tensor-support-functionals-dd2deb7a/paper.pdf) | [LaTeX](a-single-copy-gap-for-tensor-support-functionals-dd2deb7a/source.zip) · [Supplement](a-single-copy-gap-for-tensor-support-functionals-dd2deb7a/) |
 <!-- end papers -->
 
 ## Citation
