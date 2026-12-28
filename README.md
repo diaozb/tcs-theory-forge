@@ -13,6 +13,7 @@ I study how far AI systems can go in developing mathematical arguments. This col
 | Four-Party Stabilizer States: Unique Factorization and a Filtering Gap | [PDF](four-party-stabilizers/paper.pdf) | [LaTeX](four-party-stabilizers/source.zip) · [Supplement](four-party-stabilizers/) |
 | The Exact Detour Formula for Hidden Permutations with Two Controls | [PDF](the-exact-detour-formula-for-hidden-permutations-with-802f9531/paper.pdf) | [LaTeX](the-exact-detour-formula-for-hidden-permutations-with-802f9531/source.zip) · [Supplement](the-exact-detour-formula-for-hidden-permutations-with-802f9531/) |
 | A Single-Copy Gap for Tensor Support Functionals on the Boundary | [PDF](a-single-copy-gap-for-tensor-support-functionals-dd2deb7a/paper.pdf) | [LaTeX](a-single-copy-gap-for-tensor-support-functionals-dd2deb7a/source.zip) · [Supplement](a-single-copy-gap-for-tensor-support-functionals-dd2deb7a/) |
+| The Minimum Geometric Cost of Quantum Code Spaces | [PDF](the-minimum-geometric-cost-of-quantum-code-spaces-b782beac/paper.pdf) | [LaTeX](the-minimum-geometric-cost-of-quantum-code-spaces-b782beac/source.zip) · [Supplement](the-minimum-geometric-cost-of-quantum-code-spaces-b782beac/) |
 <!-- end papers -->
 
 ## Citation
