@@ -14,6 +14,7 @@ I study how far AI systems can go in developing mathematical arguments. This col
 | The Exact Detour Formula for Hidden Permutations with Two Controls | [PDF](the-exact-detour-formula-for-hidden-permutations-with-802f9531/paper.pdf) | [LaTeX](the-exact-detour-formula-for-hidden-permutations-with-802f9531/source.zip) · [Supplement](the-exact-detour-formula-for-hidden-permutations-with-802f9531/) |
 | A Single-Copy Gap for Tensor Support Functionals on the Boundary | [PDF](a-single-copy-gap-for-tensor-support-functionals-dd2deb7a/paper.pdf) | [LaTeX](a-single-copy-gap-for-tensor-support-functionals-dd2deb7a/source.zip) · [Supplement](a-single-copy-gap-for-tensor-support-functionals-dd2deb7a/) |
 | The Minimum Geometric Cost of Quantum Code Spaces | [PDF](the-minimum-geometric-cost-of-quantum-code-spaces-b782beac/paper.pdf) | [LaTeX](the-minimum-geometric-cost-of-quantum-code-spaces-b782beac/source.zip) · [Supplement](the-minimum-geometric-cost-of-quantum-code-spaces-b782beac/) |
+| Equal Tensor Spectra and a Uniform Local Filtering Gap | [PDF](equal-tensor-spectra-and-a-uniform-local-filtering-27c90933/paper.pdf) | [LaTeX](equal-tensor-spectra-and-a-uniform-local-filtering-27c90933/source.zip) · [Supplement](equal-tensor-spectra-and-a-uniform-local-filtering-27c90933/) |
 <!-- end papers -->
 
 ## Citation
